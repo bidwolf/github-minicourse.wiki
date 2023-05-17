@@ -90,6 +90,8 @@ Para adicionar códigos basta adicionar *crase*.
         `var fruta="banana" //linha de código`
 `var fruta="banana" //linha de código`
 
+Para códigos com mais de uma linha você pode envolvê-los entre 3 crases
+> Você também pode especificar a linguagem como javascript ou python por exemplo
 ```js
 fruta="banana";
 ```
@@ -97,3 +99,28 @@ fruta="banana";
 >       ```js
 >       fruta="banana";
 >       ```
+
+### 5. Tabelas
+
+As tabelas podem ser criadas utilizando a seguinte sintaxe:
+
+> coluna1|coluna2|coluna3
+>
+> :---:|:---:|:---: // centraliza o conteudo 
+>
+> conteudo1|conteudo2|conteudo3
+>
+> conteudo4|conteudo5|conteudo6
+
+Resultado:
+
+coluna1|coluna2|coluna3
+:---:|:---:|:---:
+conteudo1|conteudo2|conteudo3
+conteudo4|conteudo5|conteudo6
+
+> Você também pode colocar imagens na tabela se quiser, além de que o alinhamento pode ser:
+>
+> inicial => :---
+>
+> final => ---:
